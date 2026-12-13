@@ -26,7 +26,7 @@ The project looks beyond the consequences of marine protection for fishing. By c
 
 {{< pullquote author="Anna Abatayo" >}}Protecting the ocean can bring considerable benefits, but these benefits do not necessarily go to the same people who bear the costs. A fisher who loses access to traditional fishing grounds may not be the person who benefits from a growing tourism industry. I want to understand who gains, who loses and why, and whether this changes as marine ecosystems recover.{{< /pullquote >}}
 
-One of MARLIN is to develop an economic model that can predict how different approaches to marine conservation affect different groups in society. The findings will help inform the design of marine protected areas, not only in Indonesia and the Philippines but also elsewhere in the world.
+One goal of MARLIN is to develop an economic model that can predict how different approaches to marine conservation affect different groups in society. The findings will help inform the design of marine protected areas, not only in Indonesia and the Philippines but also elsewhere in the world.
 
 ### Returning to her roots
 
